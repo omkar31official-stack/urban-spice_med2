@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - Urban Spice</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">URBAN <span>SPICE</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservation.html">Reservation</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="hero" style="height: 60vh;">
+            <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Menu" style="position: absolute; width: 100%; height: 100%; object-fit: cover; z-index: -2;">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Our Menu</h1>
+                <p>Crafted with love, rooted in tradition</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Menu Categories -->
+            <div class="menu-categories">
+                <button class="menu-cat active" data-category="all">All</button>
+                <button class="menu-cat" data-category="starters">Starters</button>
+                <button class="menu-cat" data-category="main">Main Course</button>
+                <button class="menu-cat" data-category="breads">Breads</button>
+                <button class="menu-cat" data-category="desserts">Desserts</button>
+                <button class="menu-cat" data-category="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="menu-grid">
+                <!-- Starters -->
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Tandoori Broccoli">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Tandoori Broccoli</h3>
+                            <span>₹495</span>
+                        </div>
+                        <p class="menu-item-desc">Chargrilled broccoli with ginger, garlic, and house spice blend</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Seekh Kebab">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Seekh Kebab</h3>
+                            <span>₹595</span>
+                        </div>
+                        <p class="menu-item-desc">Minced lamb with herbs and spices, grilled in clay oven</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.pexels.com/photos/1435906/pexels-photo-1435906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Paneer Tikka">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Paneer Tikka</h3>
+                            <span>₹495</span>
+                        </div>
+                        <p class="menu-item-desc">Cottage cheese marinated in spiced yogurt, bell peppers</p>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-item" data-category="main">
+                    <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Butter Chicken">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Butter Chicken</h3>
+                            <span>₹695</span>
+                        </div>
+                        <p class="menu-item-desc">Tender chicken in rich tomato cream sauce with kasuri methi</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main">
+                    <img src="https://images.pexels.com/photos/1600711/pexels-photo-1600711.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Lamb Rogan Josh">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Lamb Rogan Josh</h3>
+                            <span>₹795</span>
+                        </div>
+                        <p class="menu-item-desc">Kashmiri lamb curry with aromatic spices and yogurt</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main">
+                    <img src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Dal Makhani">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Dal Makhani</h3>
+                            <span>₹495</span>
+                        </div>
+                        <p class="menu-item-desc">Black lentils slow-cooked overnight with cream and butter</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main">
+                    <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Hyderabadi Biryani">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Hyderabadi Biryani</h3>
+                            <span>₹825</span>
+                        </div>
+                        <p class="menu-item-desc">Aromatic basmati rice with marinated meat, saffron, and fried onions</p>
+                    </div>
+                </div>
+
+                <!-- Breads -->
+                <div class="menu-item" data-category="breads">
+                    <img src="https://images.pexels.com/photos/1435906/pexels-photo-1435906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Garlic Naan">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Garlic Naan</h3>
+                            <span>₹95</span>
+                        </div>
+                        <p class="menu-item-desc">Soft bread with fresh garlic and butter</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="breads">
+                    <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Truffle Naan">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Truffle Naan</h3>
+                            <span>₹195</span>
+                        </div>
+                        <p class="menu-item-desc">Naan with truffle oil and herbs</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gulab Jamun">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Gulab Jamun</h3>
+                            <span>₹195</span>
+                        </div>
+                        <p class="menu-item-desc">Fried milk solids soaked in rose cardamom syrup</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <img src="https://images.pexels.com/photos/1487511/pexels-photo-1487511.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Kulfi">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Pistachio Kulfi</h3>
+                            <span>₹225</span>
+                        </div>
+                        <p class="menu-item-desc">Traditional Indian ice cream with nuts and saffron</p>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-item" data-category="beverages">
+                    <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Masala Chai">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Masala Chai</h3>
+                            <span>₹125</span>
+                        </div>
+                        <p class="menu-item-desc">Spiced Indian tea with ginger and cardamom</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <img src="https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Mango Lassi">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Mango Lassi</h3>
+                            <span>₹175</span>
+                        </div>
+                        <p class="menu-item-desc">Sweet yogurt drink with Alphonso mango pulp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">URBAN <span class="text-gold">SPICE</span></div>
+            <p>Where tradition meets elegance. Experience the finest Indian cuisine in the heart of the city.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2025 Urban Spice. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
